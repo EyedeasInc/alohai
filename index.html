@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AlohAI 2026 · Author AI agents in Honolulu</title>
-  <meta name="description" content="AlohAI is a one-morning, hands-on AI training day in Honolulu for Hawaiʻi's community: author AI agents with Microsoft Copilot Studio and Power Platform. Wednesday, December 23, 2026.">
+  <meta name="description" content="AlohAI is a one-day, hands-on AI training event in Honolulu for Hawaiʻi's community: author AI agents with Microsoft Copilot Studio and Power Platform. Wednesday, December 23, 2026.">
   <link rel="canonical" href="https://alohaiconf.com/">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="img/brand/alohai-mark.svg" type="image/svg+xml">
 
   <meta property="og:title" content="AlohAI 2026 · Author AI agents in Honolulu">
-  <meta property="og:description" content="Wednesday, December 23, 2026 · Honolulu · Hands-on AI training for Hawaiʻi: author AI agents with Copilot Studio and Power Platform.">
+  <meta property="og:description" content="Wednesday, December 23, 2026 · 9:00 AM to 2:30 PM · 1177 Bishop St, Honolulu · Hands-on AI training for Hawaiʻi: author AI agents with Copilot Studio and Power Platform.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://alohaiconf.com/">
   <meta property="og:image" content="https://alohaiconf.com/img/og.png">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AlohAI 2026 · Author AI agents in Honolulu">
-  <meta name="twitter:description" content="Wednesday, December 23, 2026 · Honolulu · Hands-on AI training: author AI agents with Copilot Studio and Power Platform.">
+  <meta name="twitter:description" content="Wednesday, December 23, 2026 · 9:00 AM to 2:30 PM · Honolulu · Hands-on AI training: author AI agents with Copilot Studio and Power Platform.">
   <meta name="twitter:image" content="https://alohaiconf.com/img/og.png">
   <meta name="twitter:site" content="@thevictordantas">
 
@@ -26,15 +26,15 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "AlohAI 2026: Author AI agents with Copilot Studio and Power Platform",
-    "description": "A one-morning, hands-on AI training day in Honolulu for Hawaiʻi's community, on authoring AI agents with Microsoft Copilot Studio and Power Platform.",
-    "startDate": "2026-12-23",
-    "endDate": "2026-12-23",
+    "description": "A one-day, hands-on AI training event in Honolulu for Hawaiʻi's community, on authoring AI agents with Microsoft Copilot Studio and Power Platform.",
+    "startDate": "2026-12-23T09:00:00-10:00",
+    "endDate": "2026-12-23T14:30:00-10:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
       "@type": "Place",
-      "name": "Honolulu (venue to be announced)",
-      "address": { "@type": "PostalAddress", "addressLocality": "Honolulu", "addressRegion": "HI", "addressCountry": "US" }
+      "name": "1177 Bishop St",
+      "address": { "@type": "PostalAddress", "streetAddress": "1177 Bishop St", "addressLocality": "Honolulu", "addressRegion": "HI", "postalCode": "96813", "addressCountry": "US" }
     },
     "image": ["https://alohaiconf.com/img/og.png"],
     "organizer": { "@type": "Person", "name": "Victor Dantas", "url": "https://alohaiconf.com/" }
@@ -190,6 +190,7 @@
     .hero-copy{ position:relative; z-index:2; grid-column:7 / span 6; grid-row:1; padding-left:clamp(0px, 2vw, 32px) }
     .hero-copy h1{ font-size:clamp(3.25rem, 0.4rem + 4.9vw, 5.5rem) }
     .hero-copy .when{ font-size:var(--step-head); font-weight:700; letter-spacing:-0.03em; line-height:1.05; margin-top:32px }
+    .hero-copy .where{ font-size:var(--step-lead); font-weight:500; margin-top:10px }
     .hero-copy .lede{ font-size:var(--step-lead); line-height:1.4; margin-top:16px; max-width:30ch }
     .hero-copy .actions{ display:flex; flex-wrap:wrap; align-items:center; gap:16px 32px; margin-top:40px }
     .countdown{ font-weight:500 }
@@ -216,7 +217,6 @@
     .log li img{ width:22px; height:22px; margin-top:1px }
     .log li b{ font-weight:600 }
     .log li span{ color:var(--win-dim) }
-    .log li.done b::after{ content:""; display:inline-block; width:8px; height:8px; margin-left:8px; border-radius:50%; background:#8fe8b0; vertical-align:middle }
 
     /* Built for Hawaiʻi: lilac */
     .islands{ background:var(--lilac) }
@@ -397,6 +397,26 @@
     .photo img{ width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:14px }
     .photo figcaption{ font-size:14px; margin-top:10px }
     .wall .empty .photo{ grid-column:1 / span 5 }
+    /* Sponsors */
+    .sponsors{ background:var(--lilac) }
+    .sponsors .top{ align-items:end; row-gap:24px; margin-bottom:56px }
+    .sponsors h2{ grid-column:1 / span 6 }
+    .sponsors .top > div{ grid-column:7 / span 6; display:flex; flex-direction:column; align-items:flex-start; gap:24px }
+    .sponsors .top p{ max-width:52ch }
+    .sp-grid{ display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:var(--gap) }
+    .sp-card{ grid-column:span 4; background:#ffffff; border-radius:var(--tile); padding:36px 32px 32px; display:flex; flex-direction:column; gap:20px; text-decoration:none; transition: transform 200ms var(--ease-out) }
+    .sp-card:active{ transform:scale(0.98) }
+    @media (hover:hover) and (pointer:fine){ .sp-card[href]:hover{ transform:translateY(-4px) } }
+    .sp-logo{ height:120px; display:flex; align-items:center }
+    .sp-logo img{ max-height:120px; max-width:100%; width:auto; object-fit:contain }
+    .sp-logo.z2h{ gap:16px }
+    .sp-logo.z2h img{ height:120px }
+    .sp-logo.z2h span{ font-weight:700; font-size:40px; letter-spacing:-0.04em; line-height:1; color:#3b1c7a }
+    .sp-card b{ display:block; font-size:var(--step-lead); font-weight:700; letter-spacing:-0.02em; line-height:1.15 }
+    .sp-card span.role{ display:block; font-size:var(--step-body); font-weight:500; color:#3d3a57 }
+    .sp-card.open{ background:var(--ink); color:#fff }
+    .sp-card.open span.role{ color:#c9cbe8 }
+    .sp-card.open .sp-logo b{ font-size:var(--step-head) }
     /* Speakers */
     .speakers{ background:var(--lilac); min-height:auto }
     .speakers .head{ display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:24px 48px; margin-bottom:56px }
@@ -482,6 +502,39 @@
     .legal{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px 40px; margin-top:56px; font-size:15px; line-height:1.55 }
     .legal p{ max-width:72ch }
 
+
+    /* Motion kit, after the Zero To Hero Ignite page: typing caret, run states, blur swap, convergence, ticks */
+    .caret{ display:inline-block; width:2px; height:1.05em; background:currentColor; vertical-align:-.15em; margin-left:2px; animation: caret 1s steps(1) infinite }
+    .swap{ animation: swap 420ms var(--ease-out) }
+    @keyframes swap{ from{ opacity:0; transform:translateY(8px); filter:blur(3px) } to{ opacity:1; transform:none; filter:none } }
+    @keyframes pulse{ 50%{ transform:scale(.8) } }
+    .log li{ grid-template-columns:28px 1fr 24px !important; transition: opacity 300ms var(--ease-out) }
+    .log .dot{ width:22px; height:22px; border-radius:50%; display:grid; place-items:center; background:#2fae5e; margin-top:2px }
+    .log .dot svg, .box svg{ width:14px; height:14px; fill:none; stroke:#ffffff; stroke-width:3.2; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:24; stroke-dashoffset:0; transition: stroke-dashoffset 320ms var(--ease-out) 80ms }
+    .js .log li{ opacity:.42 }
+    .js .log li .dot{ background:transparent; box-shadow:inset 0 0 0 2px #4a4670 } /* taste-skill-ignore: inset ring drawing an empty checkbox, not a shadow */
+    .js .log li .dot svg{ stroke-dashoffset:24 }
+    .js .log li.run, .js .log li.done{ opacity:1 }
+    .js .log li.run .dot{ box-shadow:inset 0 0 0 2px var(--yellow); animation: pulse 900ms var(--ease-out) infinite } /* taste-skill-ignore: inset ring drawing an empty checkbox, not a shadow */
+    .js .log li.done .dot{ background:#2fae5e; box-shadow:none }
+    .js .log li.done .dot svg{ stroke-dashoffset:0 }
+    .converge{ position:relative; height:200px; margin-top:8px }
+    .converge i{ position:absolute; left:50%; top:50%; width:60px; height:60px; border-radius:14px; background:#ffffff; display:grid; place-items:center; transform:translate(calc(-50% + var(--x)), calc(-50% + var(--y))) rotate(var(--r)); transition: transform 1.1s var(--ease-in-out), opacity 600ms ease 500ms }
+    .converge i img{ width:32px; height:32px }
+    .converge .hub{ position:absolute; left:50%; top:50%; width:150px; height:150px; margin:-75px 0 0 -75px; border-radius:50%; background:var(--ink); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; text-align:center; font-weight:700; font-size:18px; line-height:1.15; opacity:0; transform:scale(.8); transition: opacity 500ms ease 700ms, transform 700ms var(--ease-out) 700ms }
+    .converge .hub img{ width:40px; height:40px }
+    .converge.go i{ transform:translate(-50%, -50%) rotate(0) scale(.4); opacity:0 }
+    .converge.go .hub{ opacity:1; transform:none }
+    html:not(.js) .converge i{ display:none }
+    html:not(.js) .converge .hub{ opacity:1; transform:none }
+    .box{ width:22px; height:22px; border-radius:6px; display:grid; place-items:center; flex:0 0 auto; background:#2fae5e; transition: background-color 220ms var(--ease-out), box-shadow 220ms ease }
+    .js .ticks .r:not(.on) .box{ background:transparent; box-shadow:inset 0 0 0 2px #4a4670 } /* taste-skill-ignore: inset ring drawing an empty checkbox, not a shadow */
+    .js .ticks .r:not(.on) .box svg{ stroke-dashoffset:24 }
+    .topic{ transition: transform 420ms var(--ease-out) }
+    .topic[aria-selected="true"]{ transform:translateX(12px) }
+    #hero-win [data-step]{ transition-delay:calc(var(--s, 0) * 700ms + 1500ms) }
+    #hero-win #hero-ask{ transition-delay:0ms }
+
     /* ---------- MOTION ---------- */
     .js [data-rise]{ opacity:0; transform:translateY(24px); transition: opacity 700ms var(--ease-out), transform 900ms var(--ease-out); transition-delay:calc(var(--i, 0) * 80ms) }
     .js [data-rise].in{ opacity:1; transform:none }
@@ -491,16 +544,17 @@
     .js .orb-spark.open{ transform:none; opacity:1 }
     .orb-spark.open{ animation: bob 7s var(--ease-in-out) 2s infinite alternate }
     @keyframes bob{ to{ translate:0 18px } }
-    .log li{ transition: opacity 400ms var(--ease-out), transform 400ms var(--ease-out); transition-delay:calc(var(--s, 0) * 420ms + 150ms) }
-    .js .log li{ opacity:0; transform:translateX(-10px) }
-    .js .log.play li{ opacity:1; transform:none }
     @media (prefers-reduced-motion: reduce){
       .js [data-rise]{ transform:none; transition: opacity 300ms ease }
       .js .orb, .js .orb.open{ transform:none; transition: opacity 300ms ease }
       .wave, .glint, .sunball, .bird, .frond{ animation:none }
       .surf *, .surfer, .bubble, .float{ animation:none !important }
       .bubble.b2{ opacity:0 }
-      .js .win [data-step], .js .log li{ transform:none; transition: opacity 200ms ease; transition-delay:0ms }
+      .js .win [data-step]{ transform:none; transition: opacity 200ms ease; transition-delay:0ms }
+      .js .log li, .js .log li .dot svg{ transition:none }
+      .swap, .js .log li.run .dot, .caret{ animation:none }
+      .converge i, .converge .hub, .topic, .box, .box svg{ transition:none }
+      #hero-win [data-step], #hero-win #hero-ask{ transition-delay:0ms }
       .status .dot::after, .typing::after{ animation:none }
       .stage, .stage .panel, .stage .sliver{ transition-duration:0ms !important }
       .agent .chip.new{ animation:none }
@@ -532,6 +586,11 @@
       .author h2, .author .head p, .morning h2, .morning .head p{ grid-column:1 / -1 }
       .faq h2{ grid-column:1 / -1; position:static; margin-bottom:40px }
       .faq .tiles{ grid-column:1 / -1 }
+      .sponsors h2, .sponsors .top > div{ grid-column:1 / -1 }
+      .sp-card{ grid-column:span 4; padding:28px 24px 24px }
+      .sp-logo{ height:88px }
+      .sp-logo img, .sp-logo.z2h img{ max-height:88px }
+      .sp-logo.z2h span{ font-size:28px }
       .footer .places, .footer .links{ grid-column:1 / -1 }
       .close h2{ font-size:14.5vw }
       .surf{ margin:0 -40px }
@@ -581,6 +640,8 @@
       .scene .win-body{ min-height:0; padding:16px }
       .gov-t th:nth-child(3), .gov-t td:nth-child(3){ display:none }
       .faq summary{ font-size:18px; min-height:64px; padding:16px 20px }
+      .sp-card{ grid-column:1 / -1 }
+      .sp-logo, .sp-logo img, .sp-logo.z2h img{ height:auto; max-height:88px }
       .faq .answer{ padding:0 20px 20px; font-size:16px }
       .close h2{ font-size:15vw }
       .surf{ margin:0 -18px; height:380px }
@@ -608,6 +669,7 @@
           <li><a class="navlink" href="#topics">Topics</a></li>
           <li><a class="navlink" href="#morning">Agenda</a></li>
           <li><a class="navlink" href="#faq">FAQ</a></li>
+          <li><a class="navlink" href="#sponsors">Sponsors</a></li>
           <li><a class="btn btn-ink" href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit a talk</a></li>
         </ul>
       </nav>
@@ -660,7 +722,8 @@
         <div class="hero-copy">
           <h1 data-rise style="--i:0">author ai agents in honolulu</h1>
           <p class="when" data-rise style="--i:1">Wednesday, December&nbsp;23, 2026</p>
-          <p class="lede" data-rise style="--i:2">A hands-on morning of AI training for Hawaiʻi's community. Build your first AI agent with Microsoft Copilot Studio and Power&nbsp;Platform.</p>
+          <p class="where" data-rise style="--i:1">9:00 AM to 2:30 PM · 1177 Bishop St, Honolulu</p>
+          <p class="lede" data-rise style="--i:2">A hands-on day of AI training for Hawaiʻi's community. Build your first AI agent with Microsoft Copilot Studio and Power&nbsp;Platform.</p>
           <div class="actions" data-rise style="--i:3">
             <p class="status"><span class="dot" aria-hidden="true"></span>Registration opens soon</p>
             <span class="countdown" id="countdown">Honolulu, Hawaiʻi</span>
@@ -677,7 +740,7 @@
             </div>
             <div class="win-body">
               <div class="pane">
-                <div class="msg you" data-step style="--s:0">Create an AI agent that answers questions about our surf lessons and books Saturday slots.</div>
+                <div class="msg you" data-step style="--s:0" id="hero-ask" data-text="Create an AI agent that answers questions about our surf lessons and books Saturday slots.">Create an AI agent that answers questions about our surf lessons and books Saturday slots.</div>
                 <div class="msg ai" data-step style="--s:1"><span class="who">Copilot</span>Done. I drafted <b>Nalu Helper</b>. <span class="ok">Ready to test.</span>
                   <div class="chips" style="margin-top:8px"><span class="chip"><img src="img/brand/power-pages.svg" alt="" width="16" height="16">Lesson schedule.xlsx</span><span class="chip"><img src="img/brand/power-automate.svg" alt="" width="16" height="16">Book a lesson · agent flow</span></div></div>
                 <div class="msg you" data-step style="--s:2">Test: can I book a beginner lesson Saturday at 9?</div>
@@ -697,19 +760,28 @@
         <div class="copy">
           <h2 id="about-h" data-rise>ai agents, authored</h2>
           <p class="statement" data-rise style="--i:1">AI agents aren't coded line by line anymore. They're authored, in plain words, on your own data.</p>
-          <p data-rise style="--i:2">AlohAI is a community-run training morning for Hawaiʻi's makers, small businesses, nonprofits, schools and public servants. You arrive with a job you'd like help with, and you leave with an AI agent you built yourself.</p>
+          <p data-rise style="--i:2">AlohAI is a community-run training day for Hawaiʻi's makers, small businesses, nonprofits, schools and public servants. You arrive with a job you'd like help with, and you leave with an AI agent you built yourself.</p>
+          <div class="converge" id="converge" aria-hidden="true">
+            <i style="--x:-210px;--y:-62px;--r:-14deg"><img src="img/brand/power-pages.svg" alt=""></i>
+            <i style="--x:-150px;--y:58px;--r:10deg"><img src="img/brand/dataverse.svg" alt=""></i>
+            <i style="--x:-60px;--y:-74px;--r:6deg"><img src="img/brand/power-automate.svg" alt=""></i>
+            <i style="--x:70px;--y:66px;--r:-8deg"><img src="img/mcp.svg" alt=""></i>
+            <i style="--x:150px;--y:-58px;--r:12deg"><img src="img/brand/power-apps.svg" alt=""></i>
+            <i style="--x:220px;--y:40px;--r:-10deg"><img src="img/github-copilot-icon.svg" alt=""></i>
+            <b class="hub"><img src="img/brand/copilot-studio.svg" alt="">your AI agent</b>
+          </div>
         </div>
         <figure class="log-wrap" data-rise style="--i:2">
           <div class="win log" data-ui id="log" role="img" aria-label="Illustration: the six steps Copilot Studio takes while you author an AI agent for a food bank">
             <div class="win-bar"><img src="img/brand/copilot-studio.svg" alt="" width="20" height="20">Copilot at work<span class="meta">Volunteer AI agent</span></div>
             <div class="win-body">
               <ol>
-                <li class="done" style="--s:0"><img src="img/brand/copilot-studio.svg" alt="" width="22" height="22"><div><b>Instructions written</b><br><span>From your description, in plain English</span></div></li>
-                <li class="done" style="--s:1"><img src="img/brand/power-pages.svg" alt="" width="22" height="22"><div><b>Knowledge connected</b><br><span>SharePoint · volunteer handbook</span></div></li>
-                <li class="done" style="--s:2"><img src="img/brand/dataverse.svg" alt="" width="22" height="22"><div><b>Data grounded</b><br><span>Dataverse · shifts and volunteers</span></div></li>
-                <li class="done" style="--s:3"><img src="img/brand/power-automate.svg" alt="" width="22" height="22"><div><b>Action added</b><br><span>Agent flow · send a Teams shift invite</span></div></li>
-                <li class="done" style="--s:4"><img src="img/mcp.svg" alt="" width="22" height="22"><div><b>Tool attached</b><br><span>MCP server · community event calendar</span></div></li>
-                <li style="--s:5"><img src="img/brand/agent-365.svg" alt="" width="22" height="22"><div><b>Ready to publish</b><br><span>Teams and Microsoft 365 Copilot, governed in Agent 365</span></div></li>
+                <li style="--s:0"><img src="img/brand/copilot-studio.svg" alt="" width="22" height="22"><div><b>Instructions written</b><br><span>From your description, in plain English</span></div><i class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li>
+                <li style="--s:1"><img src="img/brand/power-pages.svg" alt="" width="22" height="22"><div><b>Knowledge connected</b><br><span>SharePoint · volunteer handbook</span></div><i class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li>
+                <li style="--s:2"><img src="img/brand/dataverse.svg" alt="" width="22" height="22"><div><b>Data grounded</b><br><span>Dataverse · shifts and volunteers</span></div><i class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li>
+                <li style="--s:3"><img src="img/brand/power-automate.svg" alt="" width="22" height="22"><div><b>Action added</b><br><span>Agent flow · send a Teams shift invite</span></div><i class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li>
+                <li style="--s:4"><img src="img/mcp.svg" alt="" width="22" height="22"><div><b>Tool attached</b><br><span>MCP server · community event calendar</span></div><i class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li>
+                <li style="--s:5"><img src="img/brand/agent-365.svg" alt="" width="22" height="22"><div><b>Ready to publish</b><br><span>Teams and Microsoft 365 Copilot, governed in Agent 365</span></div><i class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></li>
               </ol>
             </div>
           </div>
@@ -909,7 +981,7 @@
       <div class="wrap">
         <div class="head">
           <h2 id="try-h" data-rise>describe it, see your ai agent</h2>
-          <p data-rise style="--i:1">This is the shift the morning is about. In Copilot Studio you start an AI agent by saying what it should do. Type a job below and watch a draft take shape: its instructions, knowledge, tools and trigger.</p>
+          <p data-rise style="--i:1">This is the shift the day is about. In Copilot Studio you start an AI agent by saying what it should do. Type a job below and watch a draft take shape: its instructions, knowledge, tools and trigger.</p>
         </div>
         <div class="studio">
           <div class="prompt" data-rise style="--i:1">
@@ -946,8 +1018,8 @@
     <section class="chapter morning" id="morning" aria-labelledby="morning-h">
       <div class="wrap">
         <div class="head">
-          <h2 id="morning-h" data-rise>how the morning runs</h2>
-          <p data-rise style="--i:1">A waʻa only moves when every seat pulls together. So does an AI agent: instructions, knowledge, tools and someone steering. The morning follows the same order. Times will be posted with the venue.</p>
+          <h2 id="morning-h" data-rise>how the day runs</h2>
+          <p data-rise style="--i:1">A waʻa only moves when every seat pulls together. So does an AI agent: instructions, knowledge, tools and someone steering. The day follows the same order, from 9:00 AM to 2:30 PM. Session times will be posted soon.</p>
         </div>
         <div class="stages" id="stages" data-rise style="--i:2">
           <div class="stage" data-open="true">
@@ -977,12 +1049,12 @@
             <span class="sliver" aria-hidden="true">build</span>
             <div class="panel" id="st-3">
               <div class="txt"><h3>build one together</h3><p>Hands-on in Copilot Studio. Describe an AI agent, ground it in real data, give it one agent flow and test it before the coffee is cold.</p></div>
-              <div class="mini" data-ui aria-hidden="true">
+              <div class="mini ticks" data-ui aria-hidden="true">
                 <div class="h"><img src="img/brand/copilot-studio.svg" alt="" width="18" height="18">Your checklist</div>
-                <div class="r"><span>Describe the AI agent</span><span class="tag go">10 min</span></div>
-                <div class="r"><span>Add knowledge</span><span class="tag go">10 min</span></div>
-                <div class="r"><span>Add an agent flow</span><span class="tag go">20 min</span></div>
-                <div class="r"><span>Test and publish</span><span class="tag wait">15 min</span></div>
+                <div class="r"><span><i class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Describe the AI agent</span><span class="tag go">10 min</span></div>
+                <div class="r"><span><i class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Add knowledge</span><span class="tag go">10 min</span></div>
+                <div class="r"><span><i class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Add an agent flow</span><span class="tag go">20 min</span></div>
+                <div class="r"><span><i class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Test and publish</span><span class="tag wait">15 min</span></div>
               </div>
             </div>
           </div>
@@ -1004,7 +1076,7 @@
             <button type="button" aria-expanded="false" aria-controls="st-5"><span class="sr-only">Steer and close</span></button>
             <span class="sliver" aria-hidden="true">steer</span>
             <div class="panel" id="st-5">
-              <div class="txt"><h3>steer, then aloha</h3><p>Responsible AI without the brakes: environments, ALM and Agent 365. Then open questions, a group photo and lunch plans.</p></div>
+              <div class="txt"><h3>steer, then aloha</h3><p>Responsible AI without the brakes: environments, ALM and Agent 365. Then open questions and a group photo to close the day.</p></div>
               <div class="mini" data-ui aria-hidden="true">
                 <div class="h"><img src="img/brand/agent-365.svg" alt="" width="18" height="18">Agent 365 · your AI agents</div>
                 <div class="r"><span>Orders AI agent</span><span class="tag go">Published</span></div>
@@ -1047,7 +1119,7 @@
         <div class="tiles">
           <details name="faq" data-rise style="--i:0" open>
             <summary>When and where is AlohAI 2026?<span class="plus" aria-hidden="true"></span></summary>
-            <div class="answer"><p>Wednesday, December 23, 2026, in Honolulu. The venue and start time will be announced here soon.</p></div>
+            <div class="answer"><p>Wednesday, December 23, 2026, from 9:00 AM to 2:30 PM, at <a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=1177+Bishop+St,+Honolulu,+HI+96813" target="_blank" rel="noreferrer">1177 Bishop St, Honolulu, HI 96813</a>.</p></div>
           </details>
           <details name="faq" data-rise style="--i:1">
             <summary>When does registration open?<span class="plus" aria-hidden="true"></span></summary>
@@ -1059,7 +1131,7 @@
           </details>
           <details name="faq" data-rise style="--i:3">
             <summary>Do I need to write code?<span class="plus" aria-hidden="true"></span></summary>
-            <div class="answer"><p>No. Authoring an AI agent starts with plain language. Developers will find plenty in the MCP, code apps and ALM parts of the morning.</p></div>
+            <div class="answer"><p>No. Authoring an AI agent starts with plain language. Developers will find plenty in the MCP, code apps and ALM parts of the day.</p></div>
           </details>
           <details name="faq" data-rise style="--i:4">
             <summary>What should I bring?<span class="plus" aria-hidden="true"></span></summary>
@@ -1067,12 +1139,39 @@
           </details>
           <details name="faq" data-rise style="--i:5">
             <summary>Can I speak?<span class="plus" aria-hidden="true"></span></summary>
-            <div class="answer"><p>Please do. Lightning talks and demos about real AI agents are the heart of the morning. <a class="textlink" href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit on Sessionize</a>.</p></div>
+            <div class="answer"><p>Please do. Lightning talks and demos about real AI agents are the heart of the day. <a class="textlink" href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit on Sessionize</a>.</p></div>
           </details>
           <details name="faq" data-rise style="--i:6">
             <summary>Who organizes AlohAI?<span class="plus" aria-hidden="true"></span></summary>
             <div class="answer"><p>AlohAI is run by the local community and organized by Microsoft MVP Victor Dantas. It isn't an official Microsoft event.</p></div>
           </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SPONSORS ================= -->
+    <section class="chapter sponsors" id="sponsors" aria-labelledby="sponsors-h">
+      <div class="wrap">
+        <div class="grid top">
+          <h2 id="sponsors-h" data-rise>mahalo to our sponsors</h2>
+          <div data-rise style="--i:1">
+            <p>AlohAI is possible because these teams back Hawaiʻi’s tech community. Platinum, Silver and Community packages are still open.</p>
+            <a class="btn btn-ink" href="mailto:victor@eyedeasinc.com?subject=AlohAI%202026%20sponsorship">Become a sponsor <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="sp-grid">
+          <a class="sp-card" href="https://www.hawaiiantel.com/business" target="_blank" rel="noreferrer" data-rise style="--i:0">
+            <div class="sp-logo"><img src="img/sponsors/hawaiian-telcom.png" width="843" height="256" alt="Hawaiian Telcom Business" loading="lazy"></div>
+            <div><span class="role">Host · Gold sponsor</span></div>
+          </a>
+          <a class="sp-card" href="https://www.fromzerotoheroes.com/" target="_blank" rel="noreferrer" data-rise style="--i:1">
+            <div class="sp-logo z2h"><img src="img/sponsors/zero-to-hero.png" width="371" height="599" alt="" loading="lazy"><span>Zero To<br>Hero</span></div>
+            <div><span class="role">Gold sponsor</span></div>
+          </a>
+          <a class="sp-card" href="https://labs.fromzerotoheroes.com" target="_blank" rel="noreferrer" data-rise style="--i:2">
+            <div class="sp-logo"><img src="img/sponsors/hero-labs.png" width="960" height="300" alt="Hero Labs" loading="lazy"></div>
+            <div><span class="role">Gold sponsor</span></div>
+          </a>
         </div>
       </div>
     </section>
@@ -1088,7 +1187,7 @@
         </div>
       </div>
       <div class="wrap row">
-        <p data-rise style="--i:1">Welcome. One morning in Honolulu, December 23, and you leave with an AI agent you authored yourself.</p>
+        <p data-rise style="--i:1">Welcome. One day in Honolulu, December 23, and you leave with an AI agent you authored yourself.</p>
         <div class="btns" data-rise style="--i:2">
           <p class="status" style="color:#fff"><span class="dot" aria-hidden="true"></span>Registration opens soon</p>
           <a class="btn btn-paper" href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit a talk</a>
@@ -1106,13 +1205,13 @@
       </div>
       <div class="grid cols">
         <ul class="places">
-          <li>Honolulu, Hawaiʻi</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=1177+Bishop+St,+Honolulu,+HI+96813" target="_blank" rel="noreferrer">1177 Bishop St, Honolulu</a></li>
           <li>December 23, 2026</li>
           <li><a href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">sessionize.com/alohai-2026</a></li>
         </ul>
         <div class="links">
           <div><b>Event</b><ul><li><a href="#about">About</a></li><li><a href="#islands">For Hawaiʻi</a></li><li><a href="#topics">Topics</a></li><li><a href="#morning">Agenda</a></li></ul></div>
-          <div><b>Take part</b><ul><li><a href="#speakers">Speakers</a></li><li><a href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit a talk</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+          <div><b>Take part</b><ul><li><a href="#sponsors">Sponsors</a></li><li><a href="#speakers">Speakers</a></li><li><a href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit a talk</a></li><li><a href="#faq">FAQ</a></li></ul></div>
           <div><b>Follow</b><ul><li><a href="https://x.com/thevictordantas" target="_blank" rel="noreferrer">@thevictordantas</a></li><li><a href="https://github.com/EyedeasInc/alohai" target="_blank" rel="noreferrer">GitHub</a></li></ul></div>
         </div>
       </div>
@@ -1157,24 +1256,55 @@
       }, { rootMargin:'0px 0px -8% 0px', threshold:0.08 });
       items.forEach(function(el){ io.observe(el); });
       var wio = new IntersectionObserver(function(entries){
-        entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('play'); wio.unobserve(e.target); } });
+        entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('play'); wio.unobserve(e.target); onPlay(e.target); } });
       }, { threshold:0.25 });
       wins.forEach(function(el){ wio.observe(el); });
     } else { playAll(); }
-    setTimeout(playAll, 7000); /* never leave content hidden */
+    setTimeout(function(){ playAll(); document.querySelectorAll('.log li').forEach(function(li){ li.classList.remove('run'); li.classList.add('done'); }); }, 9000); /* never leave content hidden */
+
+    var wait = function(ms){ return new Promise(function(res){ setTimeout(res, reduce ? 0 : ms); }); };
+
+    /* Type a message out with a caret, like a real prompt */
+    function typeOut(el){
+      var text = el.getAttribute('data-text'); if (!text) return;
+      if (reduce){ el.textContent = text; return; }
+      var caret = document.createElement('span'); caret.className = 'caret';
+      el.textContent = ''; el.appendChild(document.createTextNode('')); el.appendChild(caret);
+      var i = 0, node = el.firstChild;
+      (function step(){ i += 2; node.nodeValue = text.slice(0, i); if (i < text.length) setTimeout(step, 22); else setTimeout(function(){ caret.remove(); }, 400); })();
+    }
+
+    /* Run a log: each step waits, runs, then completes with a drawn tick */
+    async function runLog(log){
+      if (log.dataset.ran) return; log.dataset.ran = '1';
+      var rows = log.querySelectorAll('li');
+      for (var i = 0; i < rows.length; i++){
+        rows[i].classList.add('run'); await wait(i === rows.length - 1 ? 900 : 620);
+        rows[i].classList.remove('run'); rows[i].classList.add('done');
+      }
+    }
+    function onPlay(win){
+      if (win.id === 'hero-win') typeOut($('hero-ask'));
+      if (win.classList.contains('log')) runLog(win);
+    }
 
     function replay(win){
       if (!win) return;
+      if (win.id === 'hero-win') typeOut($('hero-ask'));
       win.classList.remove('play');
       win.querySelectorAll('.typing').forEach(function(t){ t.classList.remove('typing'); void t.offsetWidth; t.classList.add('typing'); });
       void win.offsetWidth; win.classList.add('play');
     }
     $('replay').addEventListener('click', function(){ replay($('hero-win')); });
 
-    /* Countdown to Dec 23, 2026 (HST) */
+    /* Countdown to Dec 23, 2026 (HST), counted up on load */
     var days = Math.ceil((Date.UTC(2026, 11, 23, 10, 0, 0) - Date.now()) / 86400000);
     var cd = $('countdown');
-    if (days > 1) cd.textContent = days + ' days to go · Honolulu';
+    if (days > 1 && !reduce){
+      var t0 = null;
+      (function tick(t){ if (!t0) t0 = t; var p = Math.min((t - t0) / 1100, 1), e = 1 - Math.pow(1 - p, 3);
+        cd.textContent = Math.round(days * e) + ' days to go · Honolulu'; if (p < 1) requestAnimationFrame(tick); })(performance.now());
+    } else if (days > 1) cd.textContent = days + ' days to go · Honolulu';
     else if (days === 1) cd.textContent = 'Tomorrow · Honolulu';
     else if (days === 0) cd.textContent = 'Today · Honolulu';
 
@@ -1184,7 +1314,7 @@
       tabs.forEach(function(t){
         var on = t === tab, panel = $(t.getAttribute('aria-controls'));
         t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panel.hidden = !on;
-        if (on) replay(panel.querySelector('.win'));
+        if (on){ replay(panel.querySelector('.win')); if (!reduce){ panel.classList.remove('swap'); void panel.offsetWidth; panel.classList.add('swap'); } }
       });
     }
     tabs.forEach(function(t, i){
@@ -1204,7 +1334,7 @@
       tps.forEach(function(t, k){
         var on = k === i, sc = $(t.getAttribute('aria-controls'));
         t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; sc.hidden = !on;
-        if (on) replay(sc);
+        if (on){ replay(sc); if (!reduce){ sc.classList.remove('swap'); void sc.offsetWidth; sc.classList.add('swap'); } }
       });
     }
     function tour(){
@@ -1231,8 +1361,25 @@
     stages.forEach(function(st){
       st.querySelector('button').addEventListener('click', function(){
         stages.forEach(function(o){ var on = o === st; o.dataset.open = on; o.querySelector('button').setAttribute('aria-expanded', on); });
+        runTicks(st);
       });
     });
+    /* Checklist ticks draw in one by one */
+    async function runTicks(st){
+      var list = st.querySelector('.ticks'); if (!list) return;
+      var rows = list.querySelectorAll('.r'); rows.forEach(function(r){ r.classList.remove('on'); });
+      await wait(450);
+      for (var i = 0; i < rows.length; i++){ rows[i].classList.add('on'); await wait(320); }
+    }
+
+    /* Scattered tools converge into one AI agent */
+    var conv = $('converge');
+    if (conv){
+      if ('IntersectionObserver' in window && !reduce){
+        var cio = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ setTimeout(function(){ conv.classList.add('go'); }, 500); cio.disconnect(); } }, { threshold:0.6 });
+        cio.observe(conv);
+      } else conv.classList.add('go');
+    }
 
     /* AI agent drafter: simple keyword rules, all client-side */
     var I = { pa:'img/brand/power-automate.svg', dv:'img/brand/dataverse.svg', pp:'img/brand/power-pages.svg', mcp:'img/mcp.svg', gh:'img/github-copilot-icon.svg', apps:'img/brand/power-apps.svg' };
