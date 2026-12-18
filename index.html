@@ -417,6 +417,46 @@
     .sp-card.open{ background:var(--ink); color:#fff }
     .sp-card.open span.role{ color:#c9cbe8 }
     .sp-card.open .sp-logo b{ font-size:var(--step-head) }
+    /* Workshop slides */
+    .slides{ background:var(--ink); color:#fff }
+    .slides .top{ align-items:end; row-gap:24px; margin-bottom:72px }
+    .slides h2{ grid-column:1 / span 6 }
+    .slides .top > div{ grid-column:7 / span 6; display:flex; flex-direction:column; align-items:flex-start; gap:24px }
+    .slides .top p{ max-width:50ch; color:#d9daf2 }
+    .slides .top p b{ color:var(--yellow); font-weight:700; letter-spacing:0.02em }
+    .track + .track{ margin-top:72px }
+    .track-head{ display:flex; align-items:baseline; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:24px }
+    .track-head h3{ font-size:var(--step-head); font-weight:700; letter-spacing:-0.03em; line-height:1.05 }
+    .track-head p{ color:#b9bbe0; max-width:52ch }
+    .decks{ display:grid; gap:var(--gap); grid-template-columns:repeat(3, minmax(0,1fr)) }
+    .track.grow .decks{ grid-template-columns:repeat(4, minmax(0,1fr)) }
+    .deck{ display:flex; flex-direction:column; gap:18px; padding:14px 14px 22px; background:#1a1c47; border-radius:var(--tile); text-decoration:none; color:#fff; transition: background-color 240ms ease, transform 160ms var(--ease-out) }
+    .deck:active{ transform:scale(0.98) }
+    .deck .shot{ overflow:hidden; border-radius:12px; aspect-ratio:16/9; background:#0b0c29 }
+    .deck .shot img{ width:100%; height:100%; object-fit:cover; transition: transform 500ms var(--ease-out) }
+    .deck .body{ padding:0 8px; display:flex; flex-direction:column; gap:8px; flex:1 }
+    .deck .lab{ color:var(--violet-soft); font-weight:700; font-size:var(--step-small) }
+    .deck h4{ margin:0; font-size:var(--step-lead); font-weight:700; letter-spacing:-0.025em; line-height:1.1 }
+    .deck .what{ color:#c9cbe8; font-size:var(--step-small); line-height:1.45 }
+    .deck .meta{ margin-top:auto; padding-top:10px; display:flex; align-items:center; justify-content:space-between; gap:12px; font-size:var(--step-small) }
+    .deck .meta span{ color:#9fa2cc }
+    .deck .meta b{ font-weight:600; color:var(--yellow); display:inline-flex; gap:6px }
+    .deck .meta b i{ font-style:normal; transition: transform 200ms var(--ease-out) }
+    .deck:focus-visible{ outline-color:var(--yellow) }
+    @media (hover:hover) and (pointer:fine){
+      .deck:hover{ background:#24275c }
+      .deck:hover .shot img{ transform:scale(1.04) }
+      .deck:hover .meta b i{ transform:translateX(4px) }
+    }
+    @media (prefers-reduced-motion: reduce){ .deck, .deck .shot img, .deck .meta b i{ transition:none } }
+    @media (max-width: 1024px){
+      .slides h2, .slides .top > div{ grid-column:1 / -1 }
+      .decks, .track.grow .decks{ grid-template-columns:repeat(2, minmax(0,1fr)) }
+    }
+    @media (max-width: 720px){
+      .decks, .track.grow .decks{ grid-template-columns:1fr }
+    }
+
     /* Speakers */
     .speakers{ background:var(--lilac); min-height:auto }
     .speakers .head{ display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:24px 48px; margin-bottom:56px }
@@ -668,6 +708,7 @@
           <li><a class="navlink" href="#islands">For Hawaiʻi</a></li>
           <li><a class="navlink" href="#topics">Topics</a></li>
           <li><a class="navlink" href="#morning">Agenda</a></li>
+          <li><a class="navlink" href="#slides">Slides</a></li>
           <li><a class="navlink" href="#faq">FAQ</a></li>
           <li><a class="navlink" href="#sponsors">Sponsors</a></li>
           <li><a class="btn" href="https://forms.cloud.microsoft/r/s8Z3r1PViG" target="_blank" rel="noreferrer">Register</a></li>
@@ -1089,6 +1130,98 @@
       </div>
     </section>
 
+    <!-- ================= WORKSHOP SLIDES ================= -->
+    <section class="chapter slides" id="slides" aria-labelledby="slides-h">
+      <div class="wrap">
+        <div class="grid top">
+          <h2 id="slides-h" data-rise>the workshop, in slides</h2>
+          <div data-rise style="--i:1">
+            <p>Seven labs rebuild Zava's travel expenses, from a SharePoint list to a mobile app. The step by step guides are in Hero Labs with the event code <b>ALOHAI2026</b>, open until January 31, 2027.</p>
+            <a class="btn btn-paper" href="https://labs.fromzerotoheroes.com" target="_blank" rel="noreferrer">Open Hero Labs <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="track start">
+          <div class="track-head" data-rise>
+            <h3>Start in Microsoft 365</h3>
+            <p>Labs 01 to 03 use SharePoint and Copilot. Lab 01 comes first; 02 and 03 build on it.</p>
+          </div>
+          <div class="decks">
+            <a class="deck" href="decks/AlohAI-2026-Lab01-Zava-SharePoint-Site.pdf" target="_blank" rel="noopener" data-rise style="--i:0">
+              <span class="shot"><img src="img/decks/lab01.jpg" width="1120" height="630" loading="lazy" alt="The Zava Travel SharePoint site with the employee travel expense list"></span>
+              <span class="body">
+                <span class="lab">Lab 01</span>
+                <h4>Set up Zava's SharePoint travel site</h4>
+                <span class="what">The site, the Travel Expenses list and the policy documents everything else reads.</span>
+                <span class="meta"><span>22 slides · PDF, 7.8 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+            <a class="deck" href="decks/AlohAI-2026-Lab02-Zava-M365-Copilot.pdf" target="_blank" rel="noopener" data-rise style="--i:1">
+              <span class="shot"><img src="img/decks/lab02.jpg" width="1120" height="630" loading="lazy" alt="Microsoft 365 Copilot answering a hotel policy question with citations"></span>
+              <span class="body">
+                <span class="lab">Lab 02</span>
+                <h4>Ask Microsoft 365 Copilot about Zava travel</h4>
+                <span class="what">Cited answers from the policy, the list and the workbook, with the free Copilot Chat.</span>
+                <span class="meta"><span>22 slides · PDF, 8.0 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+            <a class="deck" href="decks/AlohAI-2026-Lab03-Zava-Travel-Agent.pdf" target="_blank" rel="noopener" data-rise style="--i:2">
+              <span class="shot"><img src="img/decks/lab03.jpg" width="1120" height="630" loading="lazy" alt="The Zava Travel agent answering in Copilot Studio"></span>
+              <span class="body">
+                <span class="lab">Lab 03</span>
+                <h4>Build a Zava Travel agent in Copilot Studio</h4>
+                <span class="what">An agent grounded in the site and the list, built by hand in Copilot Studio.</span>
+                <span class="meta"><span>22 slides · PDF, 6.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="track grow">
+          <div class="track-head" data-rise>
+            <h3>Grow into Dataverse</h3>
+            <p>Labs 04 to 07 direct an AI agent with the Power Platform plugins. Complete Lab 00, the AI harness setup, first.</p>
+          </div>
+          <div class="decks">
+            <a class="deck" href="decks/AlohAI-2026-Lab04-Zava-Travel-Expenses.pdf" target="_blank" rel="noopener" data-rise style="--i:0">
+              <span class="shot"><img src="img/decks/lab04.jpg" width="1120" height="630" loading="lazy" alt="The Zava Expenses model-driven app with the Spend insights dashboard"></span>
+              <span class="body">
+                <span class="lab">Lab 04</span>
+                <h4>Model, app and dashboards on Dataverse</h4>
+                <span class="what">Move the list into Dataverse, then build the model-driven app and three dashboards with AI.</span>
+                <span class="meta"><span>25 slides · PDF, 9.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+            <a class="deck" href="decks/AlohAI-2026-Lab05-Zava-Travel-Assistant.pdf" target="_blank" rel="noopener" data-rise style="--i:1">
+              <span class="shot"><img src="img/decks/lab05.jpg" width="1120" height="630" loading="lazy" alt="The Zava Travel Assistant reporting an expense report's status from Dataverse"></span>
+              <span class="body">
+                <span class="lab">Lab 05</span>
+                <h4>Connect the Travel Assistant to Dataverse</h4>
+                <span class="what">An agent that reads a traveller's reports and answers with live status.</span>
+                <span class="meta"><span>23 slides · PDF, 7.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+            <a class="deck" href="decks/AlohAI-2026-Lab06-Zava-Employee-Portal.pdf" target="_blank" rel="noopener" data-rise style="--i:2">
+              <span class="shot"><img src="img/decks/lab06.jpg" width="1120" height="630" loading="lazy" alt="The Zava Employee Portal home page with a beach photo hero"></span>
+              <span class="body">
+                <span class="lab">Lab 06</span>
+                <h4>Build the employee website</h4>
+                <span class="what">A Power Pages site where every traveller files and submits their own trips.</span>
+                <span class="meta"><span>26 slides · PDF, 8.4 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+            <a class="deck" href="decks/AlohAI-2026-Lab07-Zava-Mobile-App.pdf" target="_blank" rel="noopener" data-rise style="--i:3">
+              <span class="shot"><img src="img/decks/lab07.jpg" width="1120" height="630" loading="lazy" alt="The Zava Expenses mobile app on three phone screens"></span>
+              <span class="body">
+                <span class="lab">Lab 07</span>
+                <h4>Build the mobile app</h4>
+                <span class="what">A Power Apps mobile app: add a line, snap the receipt, submit from the road.</span>
+                <span class="meta"><span>24 slides · PDF, 9.0 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= SPEAKERS ================= -->
     <section class="chapter speakers" id="speakers" aria-labelledby="speakers-h">
       <div class="wrap">
@@ -1210,7 +1343,7 @@
           <li><a href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">sessionize.com/alohai-2026</a></li>
         </ul>
         <div class="links">
-          <div><b>Event</b><ul><li><a href="#about">About</a></li><li><a href="#islands">For Hawaiʻi</a></li><li><a href="#topics">Topics</a></li><li><a href="#morning">Agenda</a></li></ul></div>
+          <div><b>Event</b><ul><li><a href="#about">About</a></li><li><a href="#islands">For Hawaiʻi</a></li><li><a href="#topics">Topics</a></li><li><a href="#morning">Agenda</a></li><li><a href="#slides">Workshop slides</a></li></ul></div>
           <div><b>Take part</b><ul><li><a href="https://forms.cloud.microsoft/r/s8Z3r1PViG" target="_blank" rel="noreferrer">Register</a></li><li><a href="#sponsors">Sponsors</a></li><li><a href="#speakers">Speakers</a></li><li><a href="https://sessionize.com/alohai-2026/" target="_blank" rel="noreferrer">Submit a talk</a></li><li><a href="#faq">FAQ</a></li></ul></div>
           <div><b>Follow</b><ul><li><a href="https://x.com/thevictordantas" target="_blank" rel="noreferrer">@thevictordantas</a></li><li><a href="https://github.com/EyedeasInc/alohai" target="_blank" rel="noreferrer">GitHub</a></li></ul></div>
         </div>
