@@ -430,6 +430,10 @@
     .track-head p{ color:#b9bbe0; max-width:52ch }
     .decks{ display:grid; gap:var(--gap); grid-template-columns:repeat(3, minmax(0,1fr)) }
     .track.grow .decks{ grid-template-columns:repeat(4, minmax(0,1fr)) }
+    .track.keynote .decks{ grid-template-columns:1fr }
+    .track.keynote .deck{ display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); align-items:stretch; gap:28px }
+    .track.keynote .deck .body{ padding:12px 8px 0 0 }
+    .track.keynote .deck h4{ font-size:var(--step-head) }
     .deck{ display:flex; flex-direction:column; gap:18px; padding:14px 14px 22px; background:#1a1c47; border-radius:var(--tile); text-decoration:none; color:#fff; transition: background-color 240ms ease, transform 160ms var(--ease-out) }
     .deck:active{ transform:scale(0.98) }
     .deck .shot{ overflow:hidden; border-radius:12px; aspect-ratio:16/9; background:#0b0c29 }
@@ -455,6 +459,8 @@
     }
     @media (max-width: 720px){
       .decks, .track.grow .decks{ grid-template-columns:1fr }
+      .track.keynote .deck{ display:flex; flex-direction:column; gap:18px }
+      .track.keynote .deck .body{ padding:0 8px }
     }
 
     /* Speakers */
@@ -1136,8 +1142,25 @@
         <div class="grid top">
           <h2 id="slides-h" data-rise>the workshop, in slides</h2>
           <div data-rise style="--i:1">
-            <p>Seven labs rebuild Zava's travel expenses, from a SharePoint list to a mobile app. The step by step guides are in Hero Labs with the event code <b>ALOHAI2026</b>, open until January 31, 2027.</p>
+            <p>The opening keynote, then seven labs that rebuild Zava's travel expenses, from a SharePoint list to a mobile app. The step by step guides are in Hero Labs with the event code <b>ALOHAI2026</b>, open until January 31, 2027.</p>
             <a class="btn btn-paper" href="https://labs.fromzerotoheroes.com" target="_blank" rel="noreferrer">Open Hero Labs <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="track keynote">
+          <div class="track-head" data-rise>
+            <h3>Opening keynote</h3>
+            <p>Hawaiian Telcom's digital transformation, from process automation to AI, and how to become a Frontier Firm.</p>
+          </div>
+          <div class="decks">
+            <a class="deck" href="decks/AlohAI-2026-Keynote.pdf" target="_blank" rel="noopener" data-rise style="--i:0">
+              <span class="shot"><img src="img/decks/keynote.jpg" width="1120" height="630" loading="lazy" alt="Keynote title slide, Becoming a Frontier Firm, over a Waikiki photo"></span>
+              <span class="body">
+                <span class="lab">Keynote</span>
+                <h4>Becoming a Frontier Firm</h4>
+                <span class="what">Phyllis Freitas on Hawaiian Telcom's journey with Power Platform and Copilot, then Victor Dantas on what Frontier Firms do differently and your first 90 days.</span>
+                <span class="meta"><span>28 slides · PDF, 8.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+              </span>
+            </a>
           </div>
         </div>
         <div class="track start">
@@ -1152,7 +1175,7 @@
                 <span class="lab">Lab 01</span>
                 <h4>Set up Zava's SharePoint travel site</h4>
                 <span class="what">The site, the Travel Expenses list and the policy documents everything else reads.</span>
-                <span class="meta"><span>22 slides · PDF, 7.8 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>23 slides · PDF, 7.6 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
             <a class="deck" href="decks/AlohAI-2026-Lab02-Zava-M365-Copilot.pdf" target="_blank" rel="noopener" data-rise style="--i:1">
@@ -1161,7 +1184,7 @@
                 <span class="lab">Lab 02</span>
                 <h4>Ask Microsoft 365 Copilot about Zava travel</h4>
                 <span class="what">Cited answers from the policy, the list and the workbook, with the free Copilot Chat.</span>
-                <span class="meta"><span>22 slides · PDF, 8.0 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>23 slides · PDF, 7.8 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
             <a class="deck" href="decks/AlohAI-2026-Lab03-Zava-Travel-Agent.pdf" target="_blank" rel="noopener" data-rise style="--i:2">
@@ -1170,7 +1193,7 @@
                 <span class="lab">Lab 03</span>
                 <h4>Build a Zava Travel agent in Copilot Studio</h4>
                 <span class="what">An agent grounded in the site and the list, built by hand in Copilot Studio.</span>
-                <span class="meta"><span>22 slides · PDF, 6.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>23 slides · PDF, 6.1 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
           </div>
@@ -1178,7 +1201,7 @@
         <div class="track grow">
           <div class="track-head" data-rise>
             <h3>Grow into Dataverse</h3>
-            <p>Labs 04 to 07 direct an AI agent with the Power Platform plugins. Complete Lab 00, the AI harness setup, first.</p>
+            <p>Labs 04 to 07 direct an AI agent with the Power Platform plugins. We recommend Lab 00, the AI harness setup, first.</p>
           </div>
           <div class="decks">
             <a class="deck" href="decks/AlohAI-2026-Lab04-Zava-Travel-Expenses.pdf" target="_blank" rel="noopener" data-rise style="--i:0">
@@ -1187,7 +1210,7 @@
                 <span class="lab">Lab 04</span>
                 <h4>Model, app and dashboards on Dataverse</h4>
                 <span class="what">Move the list into Dataverse, then build the model-driven app and three dashboards with AI.</span>
-                <span class="meta"><span>25 slides · PDF, 9.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>26 slides · PDF, 8.9 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
             <a class="deck" href="decks/AlohAI-2026-Lab05-Zava-Travel-Assistant.pdf" target="_blank" rel="noopener" data-rise style="--i:1">
@@ -1196,7 +1219,7 @@
                 <span class="lab">Lab 05</span>
                 <h4>Connect the Travel Assistant to Dataverse</h4>
                 <span class="what">An agent that reads a traveller's reports and answers with live status.</span>
-                <span class="meta"><span>23 slides · PDF, 7.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>24 slides · PDF, 7.0 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
             <a class="deck" href="decks/AlohAI-2026-Lab06-Zava-Employee-Portal.pdf" target="_blank" rel="noopener" data-rise style="--i:2">
@@ -1205,7 +1228,7 @@
                 <span class="lab">Lab 06</span>
                 <h4>Build the employee website</h4>
                 <span class="what">A Power Pages site where every traveller files and submits their own trips.</span>
-                <span class="meta"><span>26 slides · PDF, 8.4 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>27 slides · PDF, 8.2 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
             <a class="deck" href="decks/AlohAI-2026-Lab07-Zava-Mobile-App.pdf" target="_blank" rel="noopener" data-rise style="--i:3">
@@ -1214,7 +1237,7 @@
                 <span class="lab">Lab 07</span>
                 <h4>Build the mobile app</h4>
                 <span class="what">A Power Apps mobile app: add a line, snap the receipt, submit from the road.</span>
-                <span class="meta"><span>24 slides · PDF, 9.0 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
+                <span class="meta"><span>25 slides · PDF, 8.8 MB</span><b>Open slides <i aria-hidden="true">→</i></b></span>
               </span>
             </a>
           </div>
